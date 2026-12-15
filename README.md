@@ -13,7 +13,8 @@ celeste, turquesa, además de **«aleatorio»** (color al azar) y **«reiniciar�
 
 | Captura en móvil real |
 |---|
-| ![Captura](docs/captura.jpg) |
+|<img width="1080" height="2460" alt="1000214661" src="https://github.com/user-attachments/assets/f5f834bf-f309-4011-a8c2-c6da0751c562" />
+  |
 
 > Haced la captura en vuestro móvil y guardadla como `docs/captura.jpg`.
 
