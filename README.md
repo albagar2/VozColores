@@ -17,8 +17,6 @@ celeste, turquesa, además de **«aleatorio»** (color al azar) y **«reiniciar�
 
   |
 
-> Haced la captura en vuestro móvil y guardadla como `docs/captura.jpg`.
-
 ## API elegida y por qué
 
 | API | Para qué | Por qué |
