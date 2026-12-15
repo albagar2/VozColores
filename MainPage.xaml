@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="VozColores.MainPage"
+             Title="Colores por voz">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="18">
+
+            <!-- Instrucciones -->
+            <Label Text="Di un color en voz alta"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <!-- Recuadro que cambia de color -->
+            <Border x:Name="RecuadroColor"
+                    HeightRequest="220"
+                    StrokeThickness="3"
+                    Stroke="#444444"
+                    BackgroundColor="LightGray"
+                    StrokeShape="RoundRectangle 20">
+                <Label x:Name="LblNombreColor"
+                       Text="Sin color"
+                       FontSize="28"
+                       FontAttributes="Bold"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center" />
+            </Border>
+
+            <!-- Botón para empezar / parar de escuchar -->
+            <Button x:Name="BtnEscuchar"
+                    Text="🎤 Escuchar"
+                    FontSize="20"
+                    HeightRequest="60"
+                    Clicked="OnEscucharClicked" />
+
+            <!-- Estado del reconocedor -->
+            <Label x:Name="LblEstado"
+                   Text="Estado: parado"
+                   FontSize="16"
+                   HorizontalOptions="Center" />
+
+            <!-- Texto que se va reconociendo (resultado parcial) -->
+            <Label Text="Lo que estoy oyendo:" FontAttributes="Bold" />
+            <Label x:Name="LblParcial"
+                   Text="..."
+                   FontSize="16"
+                   TextColor="Gray" />
+
+            <!-- Texto final y respuesta de la app -->
+            <Label Text="Respuesta:" FontAttributes="Bold" />
+            <Label x:Name="LblRespuesta"
+                   Text="Pulsa el botón y di, por ejemplo, «rojo» o «pon el azul»."
+                   FontSize="16" />
+
+            <!-- Respuesta hablada (TextToSpeech, opcional) -->
+            <HorizontalStackLayout Spacing="10">
+                <Switch x:Name="SwHablar" IsToggled="True" VerticalOptions="Center" />
+                <Label Text="La app responde hablando" VerticalOptions="Center" />
+            </HorizontalStackLayout>
+
+            <!-- Lista de comandos disponibles -->
+            <Label Text="Comandos disponibles:" FontAttributes="Bold" />
+            <Label x:Name="LblComandos" FontSize="14" TextColor="Gray" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
