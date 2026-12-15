@@ -13,9 +13,7 @@ celeste, turquesa, además de **«aleatorio»** (color al azar) y **«reiniciar�
 
 | Captura en móvil real |
 |---|
-|
-
-  |
+| ![Captura](docs/captura.jpg) |
 
 ## API elegida y por qué
 
